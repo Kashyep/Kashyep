@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="28" viewBox="0 0 112 28">
+  <rect x="0.5" y="0.5" width="111" height="27" rx="13.5" fill="#080B14" stroke="#8DA2FF" stroke-opacity="0.42"/>
+  <g transform="translate(12, 7)" fill="none" stroke="#8DA2FF" stroke-width="1.3">
+    <rect x="1" y="1" width="5" height="5" rx="1"/>
+    <rect x="8" y="1" width="5" height="5" rx="1"/>
+    <rect x="1" y="8" width="5" height="5" rx="1"/>
+    <rect x="8" y="8" width="5" height="5" rx="1"/>
+  </g>
+  <text x="31" y="18" fill="#B8C7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Repositories</text>
+</svg>
