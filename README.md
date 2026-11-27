@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/Kashyep?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="Arnav Kashyap Whirling Repo Galaxy" />
+    <img src="./galactic-telemetry.svg" width="100%" alt="Arnav Kashyap Whirling Repo Galaxy" />
   </a>
 </p>
 
@@ -103,7 +103,7 @@
 
 <p align="center">
   <a href="https://github.com/BLITZKREIG-VOID/TenderFender">
-    <img src="./cognitive-yield.svg" width="460" alt="TenderFender — Pinned Flagship by Arnav Kashyap" />
+    <img src="./flagship-console.svg" width="460" alt="TenderFender — Pinned Flagship by Arnav Kashyap" />
   </a>
   <br />
   <sub><i>Automated tender integrity screening with Z3 formal methods &amp; GraphSAGE</i></sub>
