@@ -146,8 +146,8 @@
         <animateMotion path="M 140,0 A 140,67 0 1,1 -140,0 A 140,67 0 1,1 140,0" dur="20s" repeatCount="indefinite" />
         <circle r="11" fill="#38bdf8" fill-opacity="0.25" />
         <circle r="4" fill="#38bdf8" filter="url(#starGlow)" />
-        <rect x="-41" y="-23" width="82" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-12" text-anchor="middle" fill="#bae6fd">Aegishield</text>
+        <rect x="-46" y="-23" width="92" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-12" text-anchor="middle" fill="#bae6fd">TenderFender</text>
       </g>
 
       <!-- ✏️ EDIT: Inner Orbit Star 2 -->
@@ -155,8 +155,8 @@
         <animateMotion path="M -140,0 A 140,67 0 1,1 140,0 A 140,67 0 1,1 -140,0" dur="20s" repeatCount="indefinite" />
         <circle r="11" fill="#c084fc" fill-opacity="0.25" />
         <circle r="4" fill="#c084fc" filter="url(#starGlow)" />
-        <rect x="-38" y="-23" width="76" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-12" text-anchor="middle" fill="#e9d5ff">Trancense</text>
+        <rect x="-41" y="-23" width="82" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-12" text-anchor="middle" fill="#e9d5ff">PaisaProof</text>
       </g>
 
       <!-- ✏️ EDIT: Mid Orbit Star 3 -->
@@ -164,8 +164,8 @@
         <animateMotion path="M 0,-108 A 225,108 0 1,1 0,108 A 225,108 0 1,1 0,-108" dur="28s" repeatCount="indefinite" />
         <circle r="10" fill="#34d399" fill-opacity="0.25" />
         <circle r="3.8" fill="#34d399" filter="url(#starGlow)" />
-        <rect x="-26" y="-22" width="52" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-11" text-anchor="middle" fill="#a7f3d0">Mente</text>
+        <rect x="-46" y="-22" width="92" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-11" text-anchor="middle" fill="#a7f3d0">ScrapeBuster</text>
       </g>
 
       <!-- ✏️ EDIT: Mid Orbit Star 4 -->
@@ -173,8 +173,8 @@
         <animateMotion path="M 0,108 A 225,108 0 1,1 0,-108 A 225,108 0 1,1 0,108" dur="28s" repeatCount="indefinite" />
         <circle r="10" fill="#e879f9" fill-opacity="0.25" />
         <circle r="3.8" fill="#e879f9" filter="url(#starGlow)" />
-        <rect x="-38" y="-22" width="76" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-11" text-anchor="middle" fill="#f5d0fe">EcellDEMO</text>
+        <rect x="-27" y="-22" width="54" height="15" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-11" text-anchor="middle" fill="#f5d0fe">Karmi</text>
       </g>
 
       <!-- ✏️ EDIT: Outer Orbit Star 5 -->
@@ -182,8 +182,8 @@
         <animateMotion path="M 223,-107 A 315,151 0 1,1 -223,107 A 315,151 0 1,1 223,-107" dur="38s" repeatCount="indefinite" />
         <circle r="9" fill="#60a5fa" fill-opacity="0.22" />
         <circle r="3.5" fill="#60a5fa" filter="url(#starGlow)" />
-        <rect x="-46" y="-21" width="92" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-11" text-anchor="middle" fill="#bfdbfe">ScrapeBuster</text>
+        <rect x="-41" y="-21" width="82" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-11" text-anchor="middle" fill="#bfdbfe">Aegishield</text>
       </g>
 
       <!-- ✏️ EDIT: Outer Orbit Star 6 -->
@@ -191,8 +191,8 @@
         <animateMotion path="M -223,107 A 315,151 0 1,1 223,-107 A 315,151 0 1,1 -223,107" dur="38s" repeatCount="indefinite" />
         <circle r="9" fill="#a78bfa" fill-opacity="0.22" />
         <circle r="3.5" fill="#a78bfa" filter="url(#starGlow)" />
-        <rect x="-44" y="-21" width="88" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-11" text-anchor="middle" fill="#ddd6fe">MDoNER-Call</text>
+        <rect x="-38" y="-21" width="76" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-11" text-anchor="middle" fill="#ddd6fe">Trancense</text>
       </g>
 
       <!-- ✏️ EDIT: Outer Orbit Star 7 -->
@@ -200,8 +200,8 @@
         <animateMotion path="M -223,-107 A 315,151 0 1,1 223,107 A 315,151 0 1,1 -223,-107" dur="38s" repeatCount="indefinite" />
         <circle r="8.5" fill="#7dd3fc" fill-opacity="0.22" />
         <circle r="3.3" fill="#7dd3fc" filter="url(#starGlow)" />
-        <rect x="-46" y="-21" width="92" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-11" text-anchor="middle" fill="#e0f2fe">Fabrizio-Bot</text>
+        <rect x="-26" y="-21" width="52" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
+        <text x="0" y="-11" text-anchor="middle" fill="#e0f2fe">Mente</text>
       </g>
 
       <!-- ✏️ EDIT: Outer Orbit Star 8 -->
@@ -210,7 +210,7 @@
         <circle r="8.5" fill="#fde68a" fill-opacity="0.22" />
         <circle r="3.3" fill="#fde68a" filter="url(#starGlow)" />
         <rect x="-38" y="-21" width="76" height="14" rx="3" fill="#090d16" fill-opacity="0.82" />
-        <text x="0" y="-11" text-anchor="middle" fill="#fef3c7">11-11-Bot</text>
+        <text x="0" y="-11" text-anchor="middle" fill="#fef3c7">EcellDEMO</text>
       </g>
     </g>
 
@@ -226,10 +226,10 @@
       <text x="36" y="30" fill="#e2e8f0" font-weight="700">GALACTIC TELEMETRY // KASHYEP</text>
       
       <!-- ✏️ EDIT: Top Right HUD -->
-      <text x="876" y="30" text-anchor="end" fill="#a78bfa" font-weight="700">REPOSITORIES: 10 • ORBIT: LIVE</text>
+      <text x="876" y="30" text-anchor="end" fill="#a78bfa" font-weight="700">PINNED: 04 • ORBIT: LIVE</text>
 
       <!-- ✏️ EDIT: Bottom Left HUD -->
-      <text x="22" y="418" fill="#64748b">FOCUS: AI SYSTEMS • FULL-STACK WEB • AUTOMATION</text>
+      <text x="22" y="418" fill="#64748b">FOCUS: VERIFIABLE AI • Z3 &amp; GRAPHRAG • SECURITY INFRA</text>
       
       <!-- ✏️ EDIT: Bottom Right HUD -->
       <text x="876" y="418" text-anchor="end" fill="#38bdf8">TAP TO EXPLORE REPOSITORIES ↗</text>

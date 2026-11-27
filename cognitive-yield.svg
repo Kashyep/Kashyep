@@ -98,13 +98,13 @@
       <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
     </circle>
     <!-- Micro Header -->
-    <text x="146" y="31" fill="#8DA2FF" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4">FEATURED BUILD // SAP HACKFEST '26</text>
+    <text x="146" y="31" fill="#8DA2FF" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4">PINNED FLAGSHIP // FORMAL + GRAPH AI</text>
 
     <!-- Playlist Title -->
-    <text x="134" y="56" fill="#F2F5FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.2">AegisShield AI</text>
+    <text x="134" y="56" fill="#F2F5FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.2">TenderFender</text>
 
     <!-- Subtitle -->
-    <text x="134" y="74.5" fill="#95A5D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400">GraphRAG · Recovery Preflight · Arnav Kashyap</text>
+    <text x="134" y="74.5" fill="#95A5D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400">Z3 Solver · GraphSAGE · RAG · Arnav Kashyap</text>
 
     <!-- 14-Bar Live Harmonic Equalizer -->
     <g fill="#8DA2FF">

@@ -8,13 +8,13 @@
   </picture>
   <br />
 
-  I build resilient AI systems, full-stack web platforms, and deterministic automation pipelines. Bridging GraphRAG, TypeScript/Next.js, and Python backends to ship reliable, production-minded tools.
+  I build verifiable AI systems, deterministic verification engines, and full-stack web platforms. Bridging formal methods (Z3), GraphRAG/GraphSAGE, and production TypeScript &amp; Python backends to ship software you can audit.
 </div>
 
 
 ---
 
-<p><b>🔭 COSMIC TELEMETRY</b><br /><sub>ecosystem &amp; repository star map</sub></p>
+<p><b>🔭 COSMIC TELEMETRY</b><br /><sub>pinned flagships &amp; ecosystem star map</sub></p>
 
 <p align="center">
   <a href="https://github.com/Kashyep?tab=repositories">
@@ -24,19 +24,31 @@
 
 ---
 
-<p><b>✦ BRIGHTEST STARS</b><br /><sub>what i'm building, shipping &amp; experimenting with</sub></p>
+<p><b>✦ BRIGHTEST STARS (PINNED)</b><br /><sub>flagship systems i'm building &amp; shipping</sub></p>
 
-🛡️  **[AegisShield AI](https://github.com/Kashyep/Aegishield):** Supply-chain disruption recovery preflight powered by GraphRAG, temporal rule retrieval, deterministic LC/FTA checks, and hash-chained audit trails.<br />
+⚖️  **[TenderFender](https://github.com/BLITZKREIG-VOID/TenderFender)** *([live demo](https://tenderfender.vercel.app/))*: Automated tender integrity &amp; risk-screening platform combining Z3 formal verification, GraphSAGE collusion detection, and cited RAG decisions.<br />
 
-⚡  **[Trancense](https://github.com/Kashyep/Trancense):** Evidence-first energy-audit workspace for Indian audit teams—bill ingestion, draft verification, findings, and solar scenario modeling.<br />
+📈  **[PaisaProof (`AADHA_PS`)](https://github.com/Rossonerian/AADHA_PS)** *([live web](https://paisaproof.vercel.app))*: Indian retail investor literacy &amp; financial claim verification platform with deterministic SEBI/market-data scoring and strict output guardrails.<br />
 
-🧠  **[Mente](https://github.com/Kashyep/Mente):** Smart India Hackathon (SIH) flagship application for team Momento, built across TypeScript and Python.<br />
+🕸️  **[ScrapeBuster v3](https://github.com/BLITZKREIG-VOID/scrapebuster):** Active Layer-3 anti-scraping proxy and offensive instrumentation engine with canary payloads, decoy paths, and a SHA-256 forensic audit ledger.<br />
 
-🏛️  **[E-Cell SMVIT](https://github.com/Kashyep/EcellDEMO):** Full-stack operational &amp; member management platform ([live app](https://ecelldemo.vercel.app)) with Next.js 14, Supabase RLS, and 4-tier RBAC.<br />
+🤖  **[Karmi (`Daily Agent`)](https://github.com/Ruud-en-Blauw/Karmi):** Bounded, privacy-scoped assistant backend &amp; Android/PWA client on Azure Container Apps and Neon PostgreSQL with an offline evaluation lab.
 
-📞  **[MDoNER Service A](https://github.com/Kashyep/mdoner-service-a-call-bot):** Deterministic memory-assistance calling companion with FastAPI, speech evaluation, and Twilio webhook adapters.<br />
 
-🤖  **Automation &amp; Defense Labs:** Active anti-scraping proxy ([ScrapeBuster](https://github.com/Kashyep/scrapebuster)), X API v2 tracker ([Fabrizio Chelsea Bot](https://github.com/Kashyep/fabrizio-chelsea-bot)), and Discord automation ([11:11 Bot](https://github.com/Kashyep/11-11-bot)).
+<details>
+  <summary>🪐 <strong>More Builds &amp; Experiments</strong></summary>
+  <br />
+
+  🛡️  **[AegisShield AI](https://github.com/Kashyep/Aegishield):** Supply-chain disruption recovery preflight powered by GraphRAG, temporal rule retrieval, deterministic LC/FTA checks, and hash-chained audit trails.<br />
+
+  ⚡  **[Trancense](https://github.com/Kashyep/Trancense):** Evidence-first energy-audit workspace for Indian audit teams—bill ingestion, draft verification, findings, and solar scenario modeling.<br />
+
+  🧠  **[Mente](https://github.com/Kashyep/Mente):** Smart India Hackathon (SIH) flagship application for team Momento, built across TypeScript and Python.<br />
+
+  🏛️  **[E-Cell SMVIT](https://github.com/Kashyep/EcellDEMO)** *([live](https://ecelldemo.vercel.app))*: Operational &amp; member management platform with Next.js 14, Supabase RLS, and 4-tier RBAC.<br />
+
+  📞  **[MDoNER Service A](https://github.com/Kashyep/mdoner-service-a-call-bot):** Deterministic memory-assistance calling companion with FastAPI, speech evaluation, and Twilio webhook adapters.
+</details>
 
 
 ---
@@ -47,13 +59,13 @@
   <summary>⚡ <strong>Core Capabilities &amp; Focus</strong></summary>
   <br />
   
-  🧠 <strong>AI &amp; Retrieval Systems:</strong> GraphRAG pipelines, temporal rule retrieval, speech evaluation, and deterministic verification layers.<br />
+  ⚖️ <strong>Verifiable &amp; Deterministic AI:</strong> Z3 formal clause verification, grounded LLM extraction, GraphRAG, and strict non-advisory guardrails.<br />
   
-  🌐 <strong>Full-Stack Web Platforms:</strong> Next.js App Router, TypeScript, Supabase/PostgreSQL RLS, and role-based operational dashboards.<br />
+  🕸️ <strong>Graph &amp; Risk Intelligence:</strong> GraphSAGE collusion screening, temporal rule retrieval, and cryptographic SHA-256 audit ledgers.<br />
   
-  🤖 <strong>Bots &amp; Event Automation:</strong> Production X API v2 bots, Discord integrations, Twilio voice webhooks, and scheduled workflows.<br />
+  🌐 <strong>Full-Stack &amp; Mobile Apps:</strong> Next.js App Router, TypeScript, Dart/Flutter, FastAPI, Supabase/Neon PostgreSQL, and AWS Lambda.<br />
   
-  🛡️ <strong>Security &amp; Reliability:</strong> Contract validation, hash-chained audit ledgers, and active anti-scraping instrumentation.
+  🤖 <strong>Security &amp; Event Automation:</strong> Active Layer-3 anti-scraping instrumentation, Twilio voice pipelines, X API v2 bots, and Discord workflows.
 </details>
 
 
@@ -63,9 +75,9 @@
 
 | Domain | Languages, Frameworks &amp; Tools |
 | :--- | :--- |
-| **Languages &amp; Core**  | Python, TypeScript, JavaScript, SQL / PLpgSQL |
-| **Web &amp; Data**  | Next.js 14, Tailwind CSS, FastAPI, Supabase, PostgreSQL |
-| **AI, Infra &amp; Bots**  | GraphRAG, Docker, Twilio, X API v2, Discord.py, GitHub Actions |
+| **Languages &amp; Core**  | Python, TypeScript, Dart, JavaScript, SQL / PLpgSQL |
+| **AI, Formal &amp; Graph**  | Z3 Solver, GraphSAGE, GraphRAG, RAG, Deterministic Guardrails |
+| **Web, Cloud &amp; Data**  | Next.js 14, FastAPI, AWS Lambda, Azure Container Apps, Neon PostgreSQL, Supabase, Docker |
 
 </details>
 
@@ -80,21 +92,21 @@
 <p align="center">
   <a href="https://github.com/Kashyep"><img src="./assets/github.svg" height="24" alt="GitHub" /></a>
   <a href="https://github.com/Kashyep?tab=repositories"><img src="./assets/repositories.svg" height="24" alt="Repositories" /></a>
-  <a href="https://ecelldemo.vercel.app"><img src="./assets/ecell-live.svg" height="24" alt="E-Cell Live" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kashyep/Aegishield"><img src="./assets/aegishield.svg" height="22" alt="AegisShield AI" /></a>
-  <a href="https://github.com/Kashyep/Trancense"><img src="./assets/trancense.svg" height="22" alt="Trancense" /></a>
-  <a href="https://github.com/Kashyep/Mente"><img src="./assets/mente.svg" height="22" alt="Mente" /></a>
+  <a href="https://github.com/BLITZKREIG-VOID/TenderFender"><img src="./assets/tenderfender.svg" height="22" alt="TenderFender" /></a>
+  <a href="https://github.com/Rossonerian/AADHA_PS"><img src="./assets/paisaproof.svg" height="22" alt="PaisaProof" /></a>
+  <a href="https://github.com/BLITZKREIG-VOID/scrapebuster"><img src="./assets/scrapebuster.svg" height="22" alt="ScrapeBuster" /></a>
+  <a href="https://github.com/Ruud-en-Blauw/Karmi"><img src="./assets/karmi.svg" height="22" alt="Karmi" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kashyep/Aegishield">
-    <img src="./cognitive-yield.svg" width="460" alt="AegisShield AI — Featured Build by Arnav Kashyap" />
+  <a href="https://github.com/BLITZKREIG-VOID/TenderFender">
+    <img src="./cognitive-yield.svg" width="460" alt="TenderFender — Pinned Flagship by Arnav Kashyap" />
   </a>
   <br />
-  <sub><i>GraphRAG &amp; deterministic supply-chain recovery preflight</i></sub>
+  <sub><i>Automated tender integrity screening with Z3 formal methods &amp; GraphSAGE</i></sub>
 </p>
 
 
