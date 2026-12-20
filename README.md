@@ -8,7 +8,7 @@
   </picture>
   <br />
 
-  I build verifiable AI systems, deterministic verification engines, and full-stack web platforms. Bridging formal methods (Z3), GraphRAG/GraphSAGE, and production TypeScript &amp; Python backends to ship software you can audit.
+  I build AI-native products and evidence-driven software, working across agentic AI, LLM evaluation, formal verification, and full-stack engineering. Currently building Karmi, a privacy-focused personal AI assistant, and BriefReady, an AI-powered project brief and developer handoff platform. My work also spans graph-based risk intelligence, security tooling, and practical applications of TypeScript, Python, GraphRAG, and Z3.
 </div>
 
 
