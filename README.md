@@ -8,7 +8,7 @@
   </picture>
   <br />
 
-  I build AI-native products and evidence-driven software, working across agentic AI, LLM evaluation, formal verification, and full-stack engineering. Currently building Karmi, a privacy-focused personal AI assistant, and BriefReady, an AI-powered project brief and developer handoff platform. My work also spans graph-based risk intelligence, security tooling, and practical applications of TypeScript, Python, GraphRAG, and Z3.
+  I'm curious about what happens beyond the AI model itself. Right now, I'm working on Karmi, a platform that aims to choose the right model or specialized variant for each task, manage how it uses tools and context, and verify the results. The goal is to make AI systems more reliable, efficient, and easier to control, while learning from every execution.
 </div>
 
 
